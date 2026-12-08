@@ -11,7 +11,7 @@ The contributors are:
 - Mtende Roll
 
 The following are the requirements set by the contributors:
-- When the user visits the application, they will see a motivation quote and buttons with each muscle group listed.
+- When the user visits the application, they will see buttons with each muscle group listed.
 - When the user clicks a muscle group button, the exercise list will show exercises that target that muscle group.
 - When the user clicks on an exercise, they will be redirected to a page that shows the details of that exercise.
   The project creation had additional requirements. The site needed to:
@@ -37,7 +37,7 @@ The following are the requirements set by the contributors:
 
 ## Installation
 
-The repository, Workout-Zen, was created and cloned from GitHub. An index.html file and an exercise.html file were created and coded to contain the site content and the individual exercise content. A folder, assets, was created to house three folders: css, images, and js. The css folder contains the style sheets, style.css and exerstyle.css, which was created and coded to contain the site formatting and design for the index page and the exercise page, respectively. The images folder contains an image of the logo, the background image, and a screenshot of the live site. The js folder contains the script sheets, quote.js and workout.js, which was created and coded to allow the site to be dynamic. The file quote.js fetches and renders the motivational quotes. The file workout.js fetches and renders the exercise data.
+The repository, Workout-Zen, was created and cloned from GitHub. An index.html file and an exercise.html file were created and coded to contain the site content and the individual exercise content. A folder, assets, was created to house three folders: css, images, and js. The css folder contains the style sheets, style.css and exerstyle.css, which was created and coded to contain the site formatting and design for the index page and the exercise page, respectively. The images folder contains an image of the logo, the background image, and a screenshot of the live site. The js folder contains the script sheets, exercise-data.js, workout.js, and exercises.js, which were created and coded to allow the site to be dynamic. The file exercise-data.js lists the exercises for each muscle group and fetches exercise details from the wger exercise API. The file workout.js renders the exercise list and the favorites list on the index page. The file exercises.js renders the details of the selected exercise on the exercise page.
 
 ## Links
 
